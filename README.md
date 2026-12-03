@@ -13,13 +13,13 @@ Implementation of LSB (Least Significant Bit) Image Steganography in C to hide s
 - File Format: BMP
 
 # Usage
-- Encoding
+- Encoding :
 ./a.out -e source.bmp secret_file stego.bmp
--This embeds the secret file into the source BMP image and generates a stego image.
+ -This embeds the secret file into the source BMP image and generates a stego image.
 
-- Decoding
+- Decoding :
 ./a.out -d stego.bmp
--This extracts the hidden file from the stego image.
+ -This extracts the hidden file from the stego image.
 
 # Note
 - A valid BMP image file must be provided as the source image.
